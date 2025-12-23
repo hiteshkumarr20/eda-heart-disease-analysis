@@ -1,0 +1,5 @@
+# Ignore dataset
+data/*.csv
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
